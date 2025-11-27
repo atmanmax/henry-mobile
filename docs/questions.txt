@@ -1,0 +1,12 @@
+Henry:
+1. What search is in the background of product search? 
+2. Your live demo is down 
+3. It seems insecure that only user ID serves as the authentication token for the cart API. Especuia
+Insecure User ID storage (in AsyncStorage) and generation (via Math.random()). How should we generate and store real user ID
+5. 3rd party cookies enabled in WebView for checkout and card data input
+
+LLM: 
+1. How to handle HENRY_API_KEY? Need to make it public if we put it into mobile app
+2. Insecure User ID storage (in AsyncStorage) and generation (via Math.random()). How should we generate and store real user ID? 
+3. There is no native certificate pinning for WebViews and HTTP client allowing man-in-the-middle attacks. How can we fix it? 
+4. JavaScript Injection vulnerability 
